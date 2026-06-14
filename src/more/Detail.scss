@@ -1,0 +1,80 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Share+Tech+Mono&display=swap');
+
+
+.work {
+  min-height: 100vh;
+  padding: 120px 10%;
+  background: linear-gradient(
+    135deg,
+    #ffd60a 0%,
+    #ff8500 40%,
+    #ff5400 70%,
+    #c1121f 100%
+  );
+
+  color: white;
+
+  .work__title {
+    font-family: 'Roboto';
+    font-size: 4rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .work__img {
+    width: 100%;
+    max-width: 900px;
+    display: block;
+    margin: 0 auto 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  }
+
+  .work__text{
+    font-family: 'Roboto';
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    text-align: center;
+  }
+
+  .work__title2{
+    font-family: 'Roboto';
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #fff200;
+  }
+
+  .work__list{
+    max-width: 800px;
+    margin: auto;
+
+    .work__link{
+    margin-bottom: 15px;
+    font-family: 'Roboto';
+    color: #fff;
+    text-decoration: none;
+    }
+  }
+
+  .silka{
+    font-family: 'Roboto';
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: white;
+    color: #c1121f;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+  }
+}
